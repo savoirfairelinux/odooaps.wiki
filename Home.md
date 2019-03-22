@@ -1,4 +1,4 @@
-Welcome to the odooaps wiki!
+# Welcome to the ODOO APS wiki!
 
 Computer based planning and inventory control system using ODOO and external microservice.
 The initial phase will include a material control system that attempts to keep adequate inventory levels to assure that required materials are available when needed. It would be applicable in situations of multiple items with complex bills of materials.
